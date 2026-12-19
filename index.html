@@ -629,6 +629,9 @@
     }
 
     function selectHero(id) {
+      // 기본 삼총사(무료)는 고르면 바로 내 영웅이 돼요
+      const pick = CHARACTERS.find(c => c.id === id);
+      if (pick && pick.rarity === 'starter' && !state.unlockedIds.includes(id)) state.unlockedIds.push(id);
       if (!state.unlockedIds.includes(id)) return;
       state.activeHeroId = id;
       state.hasChosenStarter = true;
@@ -1124,6 +1127,7 @@
     }
 
     function resetProgress() {
+      if (!confirm('정말 처음부터 다시 할까요?\n모은 상평통보와 영웅이 모두 사라져요.')) return;
       localStorage.removeItem(STORAGE_KEY);
       state = {
         coins: 50,

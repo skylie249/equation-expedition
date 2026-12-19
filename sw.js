@@ -1,6 +1,6 @@
 // 방정식 원정대 service worker: 게임 파일을 미리 저장해 두고 인터넷 없이도 실행되게 합니다.
 // 게임을 고친 뒤에는 VERSION을 올려야 새 버전이 받아집니다.
-const VERSION = 'equation-expedition-v1';
+const VERSION = 'equation-expedition-v2';
 const FONTS = 'equation-expedition-fonts';
 const CORE = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
