@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>방정식 원정대 · 조선 수학 RPG</title>
+  <meta name="theme-color" content="#241612" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="방정식 원정대" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <script src="https://games.nexalab.app/playtime.js" charset="utf-8" defer></script>
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.top-0{top:0}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-0\.5{margin-top:.125rem;margin-bottom:.125rem}.my-2{margin-top:.5rem;margin-bottom:.5rem}.my-3{margin-top:.75rem;margin-bottom:.75rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-2\.5{margin-top:.625rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-20{height:5rem}.h-24{height:6rem}.h-28{height:7rem}.h-3{height:.75rem}.h-6{height:1.5rem}.h-full{height:100%}.max-h-\[90vh\]{max-height:90vh}.max-h-\[92vh\]{max-height:92vh}.min-h-\[210px\]{min-height:210px}.w-20{width:5rem}.w-24{width:6rem}.w-28{width:7rem}.w-6{width:1.5rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-6xl{max-width:72rem}.max-w-lg{max-width:32rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l-4{border-left-width:4px}.border-\[\#236b56\]{--tw-border-opacity:1;border-color:rgb(35 107 86/var(--tw-border-opacity,1))}.border-\[\#451a03\]{--tw-border-opacity:1;border-color:rgb(69 26 3/var(--tw-border-opacity,1))}.border-\[\#b8292f\]{--tw-border-opacity:1;border-color:rgb(184 41 47/var(--tw-border-opacity,1))}.border-\[\#b99768\]{--tw-border-opacity:1;border-color:rgb(185 151 104/var(--tw-border-opacity,1))}.border-\[\#c8ab82\]{--tw-border-opacity:1;border-color:rgb(200 171 130/var(--tw-border-opacity,1))}.border-\[\#cbb089\]{--tw-border-opacity:1;border-color:rgb(203 176 137/var(--tw-border-opacity,1))}.border-\[\#d4ba94\]{--tw-border-opacity:1;border-color:rgb(212 186 148/var(--tw-border-opacity,1))}.border-\[\#d6be9b\]{--tw-border-opacity:1;border-color:rgb(214 190 155/var(--tw-border-opacity,1))}.border-\[\#d99b1e\]{--tw-border-opacity:1;border-color:rgb(217 155 30/var(--tw-border-opacity,1))}.border-\[\#f59e0b\]{--tw-border-opacity:1;border-color:rgb(245 158 11/var(--tw-border-opacity,1))}.border-\[\#fde047\]\/60{border-color:rgba(253,224,71,.6)}.border-\[\#fef08a\]{--tw-border-opacity:1;border-color:rgb(254 240 138/var(--tw-border-opacity,1))}.bg-\[\#1f4f73\]{--tw-bg-opacity:1;background-color:rgb(31 79 115/var(--tw-bg-opacity,1))}.bg-\[\#236b56\]{--tw-bg-opacity:1;background-color:rgb(35 107 86/var(--tw-bg-opacity,1))}.bg-\[\#241612\]{--tw-bg-opacity:1;background-color:rgb(36 22 18/var(--tw-bg-opacity,1))}.bg-\[\#241612\]\/95{background-color:rgba(36,22,18,.95)}.bg-\[\#241913\]{--tw-bg-opacity:1;background-color:rgb(36 25 19/var(--tw-bg-opacity,1))}.bg-\[\#2b1d2e\]{--tw-bg-opacity:1;background-color:rgb(43 29 46/var(--tw-bg-opacity,1))}.bg-\[\#3b2920\]{--tw-bg-opacity:1;background-color:rgb(59 41 32/var(--tw-bg-opacity,1))}.bg-\[\#4b2e39\]{--tw-bg-opacity:1;background-color:rgb(75 46 57/var(--tw-bg-opacity,1))}.bg-\[\#6e5645\]{--tw-bg-opacity:1;background-color:rgb(110 86 69/var(--tw-bg-opacity,1))}.bg-\[\#8c7355\]{--tw-bg-opacity:1;background-color:rgb(140 115 85/var(--tw-bg-opacity,1))}.bg-\[\#b8292f\]{--tw-bg-opacity:1;background-color:rgb(184 41 47/var(--tw-bg-opacity,1))}.bg-\[\#d99b1e\]{--tw-bg-opacity:1;background-color:rgb(217 155 30/var(--tw-bg-opacity,1))}.bg-\[\#e5d5bc\]{--tw-bg-opacity:1;background-color:rgb(229 213 188/var(--tw-bg-opacity,1))}.bg-\[\#ecfdf5\]{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-\[\#ef4444\]{--tw-bg-opacity:1;background-color:rgb(239 68 68/var(--tw-bg-opacity,1))}.bg-\[\#efe2ca\]{--tw-bg-opacity:1;background-color:rgb(239 226 202/var(--tw-bg-opacity,1))}.bg-\[\#efe3cc\]{--tw-bg-opacity:1;background-color:rgb(239 227 204/var(--tw-bg-opacity,1))}.bg-\[\#fde047\]{--tw-bg-opacity:1;background-color:rgb(253 224 71/var(--tw-bg-opacity,1))}.bg-\[\#fef2f2\]{--tw-bg-opacity:1;background-color:rgb(254 242 242/var(--tw-bg-opacity,1))}.bg-\[\#fef3c7\]{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-\[\#fef9c3\]\/40{background-color:hsla(55,97%,88%,.4)}.bg-\[\#fffaf0\]{--tw-bg-opacity:1;background-color:rgb(255 250 240/var(--tw-bg-opacity,1))}.bg-\[\#fffbeb\]{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-black\/40{background-color:rgba(0,0,0,.4)}.bg-black\/70{background-color:rgba(0,0,0,.7)}.bg-black\/75{background-color:rgba(0,0,0,.75)}.bg-gray-400{--tw-bg-opacity:1;background-color:rgb(156 163 175/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/15{background-color:hsla(0,0%,100%,.15)}.bg-white\/20{background-color:hsla(0,0%,100%,.2)}.bg-white\/80{background-color:hsla(0,0%,100%,.8)}.bg-white\/85{background-color:hsla(0,0%,100%,.85)}.bg-white\/90{background-color:hsla(0,0%,100%,.9)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-\[\#2c1c18\]{--tw-gradient-from:#2c1c18 var(--tw-gradient-from-position);--tw-gradient-to:rgba(44,28,24,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-\[\#fde047\]{--tw-gradient-from:#fde047 var(--tw-gradient-from-position);--tw-gradient-to:rgba(253,224,71,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-\[\#432822\]{--tw-gradient-to:rgba(67,40,34,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#432822 var(--tw-gradient-via-position),var(--tw-gradient-to)}.via-\[\#eab308\]{--tw-gradient-to:rgba(234,179,8,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#eab308 var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-\[\#2c1c18\]{--tw-gradient-to:#2c1c18 var(--tw-gradient-to-position)}.to-\[\#92400e\]{--tw-gradient-to:#92400e var(--tw-gradient-to-position)}.p-1{padding:.25rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.pb-12{padding-bottom:3rem}.pb-3{padding-bottom:.75rem}.pt-1{padding-top:.25rem}.pt-5{padding-top:1.25rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.italic{font-style:italic}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.text-\[\#15803d\]{--tw-text-opacity:1;color:rgb(21 128 61/var(--tw-text-opacity,1))}.text-\[\#1f4f73\]{--tw-text-opacity:1;color:rgb(31 79 115/var(--tw-text-opacity,1))}.text-\[\#236b56\]{--tw-text-opacity:1;color:rgb(35 107 86/var(--tw-text-opacity,1))}.text-\[\#241612\]{--tw-text-opacity:1;color:rgb(36 22 18/var(--tw-text-opacity,1))}.text-\[\#241913\]{--tw-text-opacity:1;color:rgb(36 25 19/var(--tw-text-opacity,1))}.text-\[\#3a281d\]{--tw-text-opacity:1;color:rgb(58 40 29/var(--tw-text-opacity,1))}.text-\[\#3d291c\]{--tw-text-opacity:1;color:rgb(61 41 28/var(--tw-text-opacity,1))}.text-\[\#451a03\]{--tw-text-opacity:1;color:rgb(69 26 3/var(--tw-text-opacity,1))}.text-\[\#4b2e39\]{--tw-text-opacity:1;color:rgb(75 46 57/var(--tw-text-opacity,1))}.text-\[\#4f3a2b\]{--tw-text-opacity:1;color:rgb(79 58 43/var(--tw-text-opacity,1))}.text-\[\#5c3d0c\]{--tw-text-opacity:1;color:rgb(92 61 12/var(--tw-text-opacity,1))}.text-\[\#5c4332\]{--tw-text-opacity:1;color:rgb(92 67 50/var(--tw-text-opacity,1))}.text-\[\#6d28d9\]{--tw-text-opacity:1;color:rgb(109 40 217/var(--tw-text-opacity,1))}.text-\[\#6d5543\]{--tw-text-opacity:1;color:rgb(109 85 67/var(--tw-text-opacity,1))}.text-\[\#92400e\]{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-\[\#b45309\]{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-\[\#b8292f\]{--tw-text-opacity:1;color:rgb(184 41 47/var(--tw-text-opacity,1))}.text-\[\#e7d5b5\]{--tw-text-opacity:1;color:rgb(231 213 181/var(--tw-text-opacity,1))}.text-\[\#ead6b7\]{--tw-text-opacity:1;color:rgb(234 214 183/var(--tw-text-opacity,1))}.text-\[\#fde047\]{--tw-text-opacity:1;color:rgb(253 224 71/var(--tw-text-opacity,1))}.text-\[\#fff8eb\]{--tw-text-opacity:1;color:rgb(255 248 235/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.opacity-70{opacity:.7}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color)}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px)}.backdrop-blur,.backdrop-blur-sm{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.hover\:bg-\[\#4e372b\]:hover{--tw-bg-opacity:1;background-color:rgb(78 55 43/var(--tw-bg-opacity,1))}.hover\:bg-\[\#facc15\]:hover{--tw-bg-opacity:1;background-color:rgb(250 204 21/var(--tw-bg-opacity,1))}.hover\:bg-\[\#fde68a\]:hover{--tw-bg-opacity:1;background-color:rgb(253 230 138/var(--tw-bg-opacity,1))}.hover\:bg-\[\#fef3c7\]:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.focus\:border-\[\#b8292f\]:focus{--tw-border-opacity:1;border-color:rgb(184 41 47/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width:640px){.sm\:h-24{height:6rem}.sm\:w-24{width:6rem}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:gap-2{gap:.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:w-auto{width:auto}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:flex-row{flex-direction:row}}@media (min-width:1024px){.lg\:col-span-4{grid-column:span 4/span 4}.lg\:col-span-8{grid-column:span 8/span 8}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}</style>
+  <script>
+    // 저장 버전: 새 버전이 나와도 진행은 그대로 두고, 저장 형식이 바뀐 부분만 MIGRATE에서 고쳐요.
+    // 예) MIGRATE[2] = s => { delete s.oldField; }  그리고 SAVE_V = 2
+    (function () {
+      var KEY = 'equation_expedition_final_v1', SAVE_V = 1, MIGRATE = {};
+      try {
+        var raw = localStorage.getItem(KEY);
+        if (!raw) return;
+        var s = JSON.parse(raw), v = s.saveV || 1;
+        if (v >= SAVE_V) return;
+        for (var n = v + 1; n <= SAVE_V; n++) if (MIGRATE[n]) MIGRATE[n](s);
+        s.saveV = SAVE_V;
+        localStorage.setItem(KEY, JSON.stringify(s));
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Jua&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --hanji: #f7f0e2;
+      --hanji-dark: #eadbc2;
+      --ink: #241913;
+      --dancheong-red: #b8292f;
+      --dancheong-blue: #1f4f73;
+      --dancheong-jade: #236b56;
+      --gold: #d99b1e;
+    }
+
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 15% 12%, rgba(251, 191, 36, 0.22), transparent 36%),
+        radial-gradient(circle at 85% 10%, rgba(244, 114, 182, 0.20), transparent 38%),
+        linear-gradient(180deg, #2b1d2e 0%, #4b2e39 24%, #efe4cf 56%, #f8f2e6 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-brush {
+      font-family: 'Jua', sans-serif;
+    }
+
+    .font-batang {
+      font-family: 'Gowun Batang', serif;
+    }
+
+    .hanji-card {
+      background: linear-gradient(180deg, rgba(255, 250, 241, 0.96) 0%, rgba(244, 234, 214, 0.96) 100%);
+      border: 2px solid #b99768;
+      border-radius: 1.25rem;
+      box-shadow: 0 10px 28px rgba(36, 25, 19, 0.16), inset 0 0 0 2px rgba(255, 255, 255, 0.65);
+    }
+
+    .joseon-btn {
+      transition: transform 0.14s ease, box-shadow 0.14s ease, filter 0.14s ease;
+      box-shadow: 0 4px 0 rgba(36, 25, 19, 0.35);
+    }
+
+    .joseon-btn:hover:not(:disabled) {
+      transform: translateY(-2px);
+      filter: brightness(1.03);
+    }
+
+    .joseon-btn:active:not(:disabled) {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 rgba(36, 25, 19, 0.35);
+    }
+
+    .joseon-btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .rarity-starter { border-color: #236b56 !important; }
+    .rarity-common { border-color: #1f4f73 !important; }
+    .rarity-rare { border-color: #6d28d9 !important; }
+    .rarity-legendary {
+      border-color: #d97706 !important;
+      box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.55), 0 14px 32px rgba(180, 83, 9, 0.25) !important;
+    }
+
+    @keyframes coinSpin {
+      0% { transform: rotateY(0deg) scale(0.92); }
+      50% { transform: rotateY(180deg) scale(1.06); }
+      100% { transform: rotateY(360deg) scale(1); }
+    }
+
+    .coin-anim {
+      animation: coinSpin 2.4s ease-in-out infinite;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .float-slow {
+      animation: floatSlow 3s ease-in-out infinite;
+    }
+
+    .shake {
+      animation: shakeAnim 0.38s ease-in-out;
+    }
+
+    @keyframes shakeAnim {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-8px); }
+      75% { transform: translateX(8px); }
+    }
+  </style>
+</head>
+<body class="pb-12">
+
+  <!-- 상단 내비게이션 바 -->
+  <header class="sticky top-0 z-30 bg-[#241612]/95 backdrop-blur border-b-2 border-[#d99b1e] text-[#fff8eb]">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 cursor-pointer" onclick="switchView('battle')">
+        <span class="text-2xl">📜</span>
+        <div>
+          <h1 class="font-brush text-xl sm:text-2xl text-[#fde047] leading-none">방정식 원정대</h1>
+          <p class="text-[11px] text-[#e7d5b5]">조선 수학 RPG · 단독 출전</p>
+        </div>
+      </div>
+
+      <nav class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+        <button onclick="switchView('battle')" id="nav-battle" class="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-[#b8292f] text-white border border-[#fde047]/60">
+          ⚔️ 전장
+        </button>
+        <button onclick="switchView('codex')" id="nav-codex" class="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-[#3b2920] text-[#fff8eb] hover:bg-[#4e372b]">
+          📖 도감/대표
+        </button>
+        <button onclick="switchView('shop')" id="nav-shop" class="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-[#3b2920] text-[#fff8eb] hover:bg-[#4e372b]">
+          🏮 영입 상점
+        </button>
+        <button onclick="openModal('help-modal')" class="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-[#d99b1e] text-[#241612] hover:bg-[#facc15]">
+          ❓ 도와줘
+        </button>
+      </nav>
+
+      <div class="flex items-center gap-2 bg-black/40 border border-[#d99b1e] px-3 py-1 rounded-xl">
+        <span class="text-lg">🪙</span>
+        <span id="hud-coins" class="font-black text-sm sm:text-base text-[#fde047]">0</span>
+        <span class="text-xs text-[#e7d5b5]">냥</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- 토스트 알림 -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-[#241612] text-[#fde047] border-2 border-[#d99b1e] px-5 py-2.5 rounded-full font-bold text-sm shadow-2xl"></div>
+
+  <main class="max-w-6xl mx-auto px-3 sm:px-6 pt-5 space-y-5">
+
+    <!-- 대표 영웅 1인 단독 출전 요약 배너 -->
+    <section class="hanji-card p-4 sm:p-5 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <div id="hud-hero-svg" class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-[#efe3cc] border-2 border-[#b99768] p-1 shrink-0 float-slow"></div>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#236b56] text-white">단독 출전 대표</span>
+            <span id="hud-hero-rarity" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#d99b1e] text-[#241612]">기본 삼총사</span>
+            <span id="hud-master-badge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#4b2e39] text-[#fde047]">최고난도 미클리어</span>
+          </div>
+          <h2 id="hud-hero-title" class="font-brush text-2xl sm:text-3xl text-[#241913] mt-1">√ 루트</h2>
+          <p id="hud-hero-perk" class="text-xs sm:text-sm text-[#5c4332] font-medium"></p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2 w-full md:w-auto justify-end">
+        <div class="bg-white/85 border border-[#c8ab82] rounded-xl px-3 py-2 text-center">
+          <div class="text-[11px] text-[#6d5543]">정답 / 오답</div>
+          <div id="hud-stats" class="font-black text-sm text-[#241913]">0 / 0</div>
+        </div>
+        <button onclick="openModal('starter-modal')" class="joseon-btn px-3.5 py-2.5 rounded-xl bg-[#236b56] text-white text-xs sm:text-sm font-bold">
+          대표 교체
+        </button>
+        <button onclick="resetProgress()" class="joseon-btn px-3 py-2.5 rounded-xl bg-[#6e5645] text-white text-xs sm:text-sm font-bold">
+          초기화
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 1. 전장 (방정식 선택 · 모드 · 난이도 · 전투) ==================== -->
+    <section id="view-battle" class="space-y-5">
+      <!-- 설정 패널 -->
+      <div class="hanji-card p-4 sm:p-6 space-y-4">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <!-- 방정식 종류 선택 -->
+          <div class="bg-white/80 rounded-2xl p-3.5 border border-[#cbb089]">
+            <div class="text-xs font-bold text-[#6d5543] mb-2">① 방정식 종류 선택</div>
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="setEquationType('linear')" id="eq-linear" class="py-2.5 px-3 rounded-xl font-bold text-sm border-2 transition">
+                📐 일차방정식
+              </button>
+              <button onclick="setEquationType('quadratic')" id="eq-quadratic" class="py-2.5 px-3 rounded-xl font-bold text-sm border-2 transition">
+                📈 이차방정식
+              </button>
+            </div>
+          </div>
+
+          <!-- 모드 선택 (연습: 도형 / 실전: 숫자 / 최고난도) -->
+          <div class="bg-white/80 rounded-2xl p-3.5 border border-[#cbb089]">
+            <div class="text-xs font-bold text-[#6d5543] mb-2">② 풀이 모드 선택</div>
+            <div class="grid grid-cols-3 gap-1.5">
+              <button onclick="setMode('practice')" id="mode-practice" class="py-2.5 px-2 rounded-xl font-bold text-xs sm:text-sm border-2 transition">
+                📏 연습<br/><span class="text-[10px] font-normal">(도형 문제)</span>
+              </button>
+              <button onclick="setMode('real')" id="mode-real" class="py-2.5 px-2 rounded-xl font-bold text-xs sm:text-sm border-2 transition">
+                🔢 실전<br/><span class="text-[10px] font-normal">(숫자 식)</span>
+              </button>
+              <button onclick="setMode('master')" id="mode-master" class="py-2.5 px-2 rounded-xl font-bold text-xs sm:text-sm border-2 transition">
+                👑 최고난도<br/><span class="text-[10px] font-normal">(이차 전용)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 난이도 선택 (차등 보상) -->
+          <div class="bg-white/80 rounded-2xl p-3.5 border border-[#cbb089]">
+            <div class="text-xs font-bold text-[#6d5543] mb-2">③ 난이도 & 기본 보상</div>
+            <div class="grid grid-cols-4 gap-1.5" id="difficulty-buttons">
+              <button onclick="setDifficulty('low')" id="diff-low" class="py-2 px-1 rounded-xl font-bold text-xs border-2 transition">
+                하<br/><span class="text-[10px]">+15냥</span>
+              </button>
+              <button onclick="setDifficulty('mid')" id="diff-mid" class="py-2 px-1 rounded-xl font-bold text-xs border-2 transition">
+                중<br/><span class="text-[10px]">+25냥</span>
+              </button>
+              <button onclick="setDifficulty('high')" id="diff-high" class="py-2 px-1 rounded-xl font-bold text-xs border-2 transition">
+                상<br/><span class="text-[10px]">+40냥</span>
+              </button>
+              <button onclick="setDifficulty('master')" id="diff-master" class="py-2 px-1 rounded-xl font-bold text-xs border-2 transition">
+                극<br/><span class="text-[10px]">+75냥</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 bg-[#efe2ca] rounded-xl px-4 py-2.5 text-xs sm:text-sm">
+          <div id="stage-summary" class="font-bold text-[#3d291c]"></div>
+          <button onclick="generateNewQuestion()" class="joseon-btn px-3.5 py-1.5 rounded-lg bg-[#1f4f73] text-white font-bold text-xs">
+            🔄 새 문제 뽑기
+          </button>
+        </div>
+      </div>
+
+      <!-- 1:1 전투 & 문제 보드 -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <!-- 좌측: 체력 게이지 & 적(요괴/시련) -->
+        <div class="lg:col-span-4 hanji-card p-4 sm:p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#b8292f] text-white" id="enemy-tag">문관 요괴</span>
+              <span class="text-xs font-bold text-[#6d5543]" id="streak-badge">연속 0콤보</span>
+            </div>
+
+            <div class="bg-[#2b1d2e] text-white rounded-2xl p-4 text-center border-2 border-[#d99b1e]">
+              <div id="enemy-emoji" class="text-5xl mb-1">👺</div>
+              <div id="enemy-name" class="font-brush text-2xl text-[#fde047]">산수 도깨비</div>
+              <div class="mt-2.5 text-left">
+                <div class="flex justify-between text-[11px] mb-1">
+                  <span>적 체력</span>
+                  <span id="enemy-hp-text">100 / 100</span>
+                </div>
+                <div class="w-full h-3 bg-white/20 rounded-full overflow-hidden">
+                  <div id="enemy-hp-bar" class="h-full bg-[#ef4444] transition-all duration-300" style="width:100%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white/85 rounded-2xl p-3.5 border border-[#c8ab82]">
+              <div class="flex justify-between text-xs font-bold mb-1">
+                <span id="player-hp-label">대표 영웅 체력</span>
+                <span id="player-hp-text">100 / 100</span>
+              </div>
+              <div class="w-full h-3 bg-[#e5d5bc] rounded-full overflow-hidden">
+                <div id="player-hp-bar" class="h-full bg-[#236b56] transition-all duration-300" style="width:100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-[#fffaf0] border border-[#d6be9b] rounded-xl p-3 text-xs text-[#4f3a2b] space-y-1">
+            <div class="font-bold text-[#b8292f]">💡 전설 영웅(∞ 무한대) 해금 조건</div>
+            <div>① 이차방정식 <strong>최고난도</strong> 클리어</div>
+            <div>② 상평통보 <strong>1,000냥</strong> 보유</div>
+          </div>
+        </div>
+
+        <!-- 우측: 문제 출제 및 답안 입력 -->
+        <div id="question-card" class="lg:col-span-8 hanji-card p-5 sm:p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span id="question-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-[#1f4f73] text-white">일차방정식 · 연습(도형)</span>
+            <button onclick="toggleHint()" class="px-3 py-1 rounded-full text-xs font-bold bg-[#fef3c7] text-[#92400e] border border-[#f59e0b] hover:bg-[#fde68a]">
+              💡 풀이 힌트 보기
+            </button>
+          </div>
+
+          <!-- 도형 또는 수식 영역 -->
+          <div id="question-visual" class="bg-white rounded-2xl border-2 border-[#d4ba94] p-4 sm:p-5 min-h-[210px] flex flex-col items-center justify-center text-center"></div>
+
+          <!-- 힌트 박스 -->
+          <div id="hint-box" class="hidden bg-[#fffbeb] border-l-4 border-[#d99b1e] rounded-xl p-3.5 text-xs sm:text-sm text-[#5c3d0c] font-batang"></div>
+
+          <!-- 입력 모드: 객관식 + 단답 입력 -->
+          <div class="space-y-3">
+            <div id="choices-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div>
+
+            <div class="flex flex-col sm:flex-row gap-2 pt-1">
+              <input id="answer-input" type="text" placeholder="직접 입력 (예: 5 또는 2, 3)" class="flex-1 px-4 py-3 rounded-xl border-2 border-[#b99768] bg-white font-bold text-sm focus:outline-none focus:border-[#b8292f]" onkeydown="if(event.key==='Enter') submitTypedAnswer()" />
+              <button onclick="submitTypedAnswer()" class="joseon-btn px-6 py-3 rounded-xl bg-[#b8292f] text-white font-bold text-sm">
+                ⚔️ 정답 제출
+              </button>
+            </div>
+          </div>
+
+          <!-- 피드백 영역 -->
+          <div id="feedback-box" class="hidden rounded-2xl p-4 border-2 space-y-2">
+            <div id="feedback-title" class="font-brush text-2xl"></div>
+            <div id="feedback-exp" class="text-xs sm:text-sm font-batang leading-relaxed"></div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button id="reopen-reward-btn" onclick="openModal('reward-modal')" class="hidden joseon-btn px-4 py-2 rounded-xl bg-[#d99b1e] text-[#241612] font-bold text-xs sm:text-sm">
+                🪙 상평통보 보상창 다시 보기
+              </button>
+              <button onclick="generateNewQuestion()" class="joseon-btn px-4 py-2 rounded-xl bg-[#236b56] text-white font-bold text-xs sm:text-sm">
+                다음 문제로 ➔
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. 캐릭터 도감 & 대표 영웅 교체 ==================== -->
+    <section id="view-codex" class="hidden space-y-4">
+      <div class="hanji-card p-5">
+        <h2 class="font-brush text-3xl text-[#241913]">📖 조선 수학 영웅 도감</h2>
+        <p class="text-xs sm:text-sm text-[#5c4332] mt-1">보유 중인 영웅 중 <strong>단 1명</strong>만 대표로 선택해 1:1 전투에 단독 출전할 수 있습니다.</p>
+      </div>
+      <div id="codex-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- ==================== 3. 영입 상점 ==================== -->
+    <section id="view-shop" class="hidden space-y-4">
+      <div class="hanji-card p-5 bg-gradient-to-r from-[#2c1c18] via-[#432822] to-[#2c1c18] text-[#fff8eb] flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <span class="px-2.5 py-0.5 rounded-full bg-[#d99b1e] text-[#241612] text-xs font-bold">한양 상평통보 영입소</span>
+          <h2 class="font-brush text-3xl text-[#fde047] mt-1">수학 기호 영웅 영입</h2>
+          <p class="text-xs sm:text-sm text-[#ead6b7] mt-1">
+            일반 50냥 · 희귀 200냥 · 전설 1,000냥 + 이차방정식 최고난도 클리어
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-1.5" id="shop-filters">
+          <button onclick="setShopFilter('all')" data-filter="all" class="shop-filter px-3 py-1.5 rounded-xl text-xs font-bold bg-[#fde047] text-[#241612]">전체</button>
+          <button onclick="setShopFilter('starter')" data-filter="starter" class="shop-filter px-3 py-1.5 rounded-xl text-xs font-bold bg-white/15 text-white">기본</button>
+          <button onclick="setShopFilter('common')" data-filter="common" class="shop-filter px-3 py-1.5 rounded-xl text-xs font-bold bg-white/15 text-white">일반(50)</button>
+          <button onclick="setShopFilter('rare')" data-filter="rare" class="shop-filter px-3 py-1.5 rounded-xl text-xs font-bold bg-white/15 text-white">희귀(200)</button>
+          <button onclick="setShopFilter('legendary')" data-filter="legendary" class="shop-filter px-3 py-1.5 rounded-xl text-xs font-bold bg-white/15 text-white">전설(1000)</button>
+        </div>
+      </div>
+      <div id="shop-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 모달 1: 기본 삼총사 1인 선택 ==================== -->
+  <div id="starter-modal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="hanji-card max-w-4xl w-full p-5 sm:p-7 space-y-5 max-h-[92vh] overflow-y-auto">
+      <div class="text-center">
+        <span class="px-3 py-1 rounded-full bg-[#236b56] text-white text-xs font-bold">단독 출전 영웅 선택</span>
+        <h2 class="font-brush text-3xl sm:text-4xl text-[#241913] mt-2">함께할 대표 영웅 1명을 고르시오</h2>
+        <p class="text-xs sm:text-sm text-[#5c4332] mt-1">기본 삼총사 중 한 명만 선택해 1:1 대결에 출전합니다.</p>
+      </div>
+      <div id="starter-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+    </div>
+  </div>
+
+  <!-- ==================== 모달 2: 상평통보 획득 축제 화면 ==================== -->
+  <div id="reward-modal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="hanji-card max-w-lg w-full p-6 text-center space-y-4 border-4 border-[#d99b1e]">
+      <div class="inline-block px-4 py-1 rounded-full bg-[#b8292f] text-[#fde047] font-bold text-xs">
+        常平通寶 · 보상 지급
+      </div>
+      <h2 class="font-brush text-4xl text-[#241913]">상평통보 획득했습니다!</h2>
+
+      <div class="flex items-center justify-center gap-5 py-2">
+        <div id="reward-hero-svg" class="w-24 h-24 rounded-2xl bg-[#efe3cc] border-2 border-[#b99768] p-1"></div>
+        <div class="w-28 h-28 rounded-full bg-gradient-to-br from-[#fde047] via-[#eab308] to-[#92400e] border-4 border-[#fef08a] flex flex-col items-center justify-center shadow-xl coin-anim">
+          <span class="font-batang font-black text-xl text-[#451a03] leading-tight">常平</span>
+          <span class="w-6 h-6 border-2 border-[#451a03] my-0.5 bg-[#fef9c3]/40"></span>
+          <span class="font-batang font-black text-xl text-[#451a03] leading-tight">通寶</span>
+        </div>
+      </div>
+
+      <div id="reward-breakdown" class="bg-white/90 rounded-2xl p-3.5 border border-[#c8ab82] text-xs sm:text-sm font-batang space-y-1 text-[#3d291c]"></div>
+      <p class="text-xs text-[#6d5543]">이 동전으로 영입 상점에서 새로운 수학 기호 영웅을 만나보세요!</p>
+
+      <button onclick="closeModal('reward-modal')" class="joseon-btn w-full py-3 rounded-xl bg-[#236b56] text-white font-bold text-sm">
+        확인하고 계속하기
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== 모달 3: 도와줘 (풀이 안내 창) ==================== -->
+  <div id="help-modal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="hanji-card max-w-2xl w-full p-6 space-y-4 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-[#cbb089] pb-3">
+        <h2 class="font-brush text-3xl text-[#241913]">❓ 도와줘 · 방정식 풀이 비급</h2>
+        <button onclick="closeModal('help-modal')" class="px-3 py-1 rounded-lg bg-[#241913] text-white text-xs font-bold">닫기</button>
+      </div>
+
+      <div class="space-y-4 text-xs sm:text-sm font-batang leading-relaxed text-[#3a281d]">
+        <div class="bg-white/90 rounded-2xl p-4 border border-[#c8ab82]">
+          <h3 class="font-brush text-xl text-[#1f4f73] mb-1.5">1. 일차방정식 푸는 법 (ax + b = c)</h3>
+          <p>• <strong>이항:</strong> 더하기/빼기 항은 부호를 바꿔 반대편으로 옮깁니다. (예: <code>2x + 4 = 14</code> → <code>2x = 10</code>)</p>
+          <p>• <strong>양변 나누기:</strong> x 앞의 계수로 양변을 나눕니다. (예: <code>2x = 10</code> → <code>x = 5</code>)</p>
+          <p>• <strong>도형 연습:</strong> 둘레는 <code>2×(가로+세로)</code>, 넓이는 <code>가로×세로</code>로 식을 세워 x를 구합니다.</p>
+        </div>
+
+        <div class="bg-white/90 rounded-2xl p-4 border border-[#c8ab82]">
+          <h3 class="font-brush text-xl text-[#b8292f] mb-1.5">2. 이차방정식 푸는 법 (x² - (α+β)x + αβ = 0)</h3>
+          <p>• <strong>인수분해:</strong> 곱해서 상수항, 더해서 x 계수가 되는 두 수를 찾아 <code>(x - α)(x - β) = 0</code>으로 만듭니다.</p>
+          <p>• <strong>근의 공식:</strong> 인수분해가 어렵다면 <code>x = (-b ± √(b² - 4ac)) / 2a</code>를 활용합니다.</p>
+          <p>• <strong>최고난도 계수 처리:</strong> <code>ax² + bx + c = 0</code>에서 먼저 <code>a</code>로 나누거나 이항해 정리한 뒤 해를 구합니다.</p>
+        </div>
+
+        <div class="bg-[#fffbeb] rounded-2xl p-4 border border-[#d99b1e]">
+          <h3 class="font-brush text-xl text-[#92400e] mb-1.5">3. 등급 & 보상 안내</h3>
+          <p>• 난이도 <strong>하(+15) / 중(+25) / 상(+40) / 극(+75)</strong> 및 모드 보너스로 상평통보를 얻습니다.</p>
+          <p>• <strong>일반(50냥):</strong> ±, ∠ · <strong>희귀(200냥):</strong> ∫, eˣ, Δ, θ, λ · <strong>전설(1,000냥 + 최고난도 클리어):</strong> ∞</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'equation_expedition_final_v1';
+
+    const CHARACTERS = [
+      // 기본 삼총사 (4번째 참고 이미지 기반)
+      {
+        id: 'root', name: '루트', symbol: '√', rarity: 'starter', price: 0,
+        role: '지혜로운 수학 도사', quote: '"어려운 문제도 차근차근 풀어내요!"',
+        perkType: 'hint_bonus', perkDesc: '힌트 활용 시 추가 상평통보 +5냥 & 안정적 수련',
+        color: '#236b56', robe: '#15803d', accent: '#fde047', hat: 'gat'
+      },
+      {
+        id: 'pi', name: '파이', symbol: 'π', rarity: 'starter', price: 0,
+        role: '호기심 많은 학자', quote: '"세상의 모든 수를 알고 싶어요!"',
+        perkType: 'flat_5', perkDesc: '모든 정답 시 상평통보 +5냥 추가',
+        color: '#1f4f73', robe: '#2563eb', accent: '#f472b6', hat: 'dangui'
+      },
+      {
+        id: 'sigma', name: '시그마', symbol: 'Σ', rarity: 'starter', price: 0,
+        role: '용감한 무사', quote: '"수학도, 모험도 포기하지 않아요!"',
+        perkType: 'dmg_plus', perkDesc: '전투 공격력 +15 & 실전/최고난도 +6냥',
+        color: '#b8292f', robe: '#b91c1c', accent: '#fbbf24', hat: 'headband'
+      },
+      // 일반 등급 (50냥)
+      {
+        id: 'plusminus', name: '플러스마이너스', symbol: '±', rarity: 'common', price: 50,
+        role: '두 얼굴의 균형사', quote: '"양과 음, 두 갈래 길을 모두 읽어요."',
+        perkType: 'quad_bonus', perkDesc: '이차방정식 정답 시 상평통보 +10냥',
+        color: '#475569', robe: '#334155', accent: '#38bdf8', hat: 'scholar'
+      },
+      {
+        id: 'angle', name: '각도', symbol: '∠', rarity: 'common', price: 50,
+        role: '도형 감각의 선비', quote: '"도형 속 각도만 보면 답이 보여요!"',
+        perkType: 'practice_bonus', perkDesc: '연습(도형) 문제 정답 시 상평통보 +12냥',
+        color: '#be185d', robe: '#db2777', accent: '#fbcfe8', hat: 'dangui'
+      },
+      // 희귀 등급 (200냥)
+      {
+        id: 'integral', name: '적분', symbol: '∫', rarity: 'rare', price: 200,
+        role: '세상을 더하는 소녀', quote: '"작은 지혜를 모아 큰 보상으로!"',
+        perkType: 'streak_3', perkDesc: '연속 콤보당 상평통보 +4냥 누적',
+        color: '#6d28d9', robe: '#7c3aed', accent: '#ddd6fe', hat: 'dangui'
+      },
+      {
+        id: 'exp', name: '지수', symbol: 'eˣ', rarity: 'rare', price: 200,
+        role: '거듭제곱의 책사', quote: '"성장은 멈추지 않아요!"',
+        perkType: 'x2_every_3', perkDesc: '3연속 정답마다 상평통보 2배 지급',
+        color: '#4338ca', robe: '#312e81', accent: '#e879f9', hat: 'scholar'
+      },
+      {
+        id: 'delta', name: '델타', symbol: 'Δ', rarity: 'rare', price: 200,
+        role: '변화의 탐험가', quote: '"변화량을 재면 정답이 열려요."',
+        perkType: 'real_bonus', perkDesc: '실전(숫자) 정답 시 상평통보 +15냥',
+        color: '#0369a1', robe: '#0284c7', accent: '#e0f2fe', hat: 'gat'
+      },
+      {
+        id: 'theta', name: '세타(세라)', symbol: 'θ', rarity: 'rare', price: 200,
+        role: '조화의 수호자', quote: '"흔들리지 않는 균형을 지켜요."',
+        perkType: 'shield', perkDesc: '오답 피해 50% 감소 & 정답 +8냥',
+        color: '#86198f', robe: '#a21caf', accent: '#fde047', hat: 'dangui'
+      },
+      {
+        id: 'lambda', name: '람다', symbol: 'λ', rarity: 'rare', price: 200,
+        role: '비율의 도사', quote: '"숨겨진 황금 비율을 찾았어요."',
+        perkType: 'flat_18', perkDesc: '모든 문제 정답 시 상평통보 +18냥',
+        color: '#b45309', robe: '#d97706', accent: '#fef3c7', hat: 'scholar'
+      },
+      // 전설 등급 (1,000냥 + 이차방정식 최고난도 클리어)
+      {
+        id: 'infinity', name: '무한대', symbol: '∞', rarity: 'legendary', price: 1000, requiresMaster: true,
+        role: '끝없는 가능성의 전설', quote: '"한계를 넘어 무한의 지혜로!"',
+        perkType: 'legend_x2', perkDesc: '모든 상평통보 보상 2배 & 공격력 +30',
+        color: '#d97706', robe: '#f59e0b', accent: '#fef08a', hat: 'crown'
+      }
+    ];
+
+    const RARITY_META = {
+      starter: { label: '기본 삼총사', cls: 'rarity-starter', badge: '#236b56' },
+      common: { label: '일반 (50냥)', cls: 'rarity-common', badge: '#1f4f73' },
+      rare: { label: '희귀 (200냥)', cls: 'rarity-rare', badge: '#6d28d9' },
+      legendary: { label: '전설 (1,000냥)', cls: 'rarity-legendary', badge: '#d97706' }
+    };
+
+    const DIFF_REWARD = { low: 15, mid: 25, high: 40, master: 75 };
+
+    let state = {
+      coins: 50,
+      activeHeroId: 'root',
+      unlockedIds: ['root'],
+      hasChosenStarter: false,
+      masterCleared: false,
+      correctCount: 0,
+      wrongCount: 0,
+      eqType: 'linear',      // 'linear' | 'quadratic'
+      mode: 'practice',      // 'practice' | 'real' | 'master'
+      difficulty: 'low',     // 'low' | 'mid' | 'high' | 'master'
+      shopFilter: 'all'
+    };
+
+    let battle = {
+      enemyHp: 100,
+      enemyMaxHp: 100,
+      playerHp: 100,
+      playerMaxHp: 100,
+      streak: 0,
+      question: null,
+      hintUsed: false,
+      answered: false,
+      lastReward: null
+    };
+
+    function renderHeroSVG(hero) {
+      return `
+        <svg viewBox="0 0 120 120" class="w-full h-full">
+          ${hero.rarity === 'legendary' ? '<circle cx="60" cy="60" r="54" fill="none" stroke="#facc15" stroke-width="3" stroke-dasharray="5,4"/>' : ''}
+          <path d="M24 112 L36 68 L84 68 L96 112 Z" fill="${hero.robe}" stroke="#241913" stroke-width="2.5"/>
+          <path d="M48 68 L60 84 L72 68" fill="none" stroke="${hero.accent}" stroke-width="4"/>
+          <circle cx="60" cy="52" r="20" fill="#ffe4d1" stroke="#241913" stroke-width="2"/>
+          <circle cx="53" cy="51" r="2.6" fill="#241913"/>
+          <circle cx="67" cy="51" r="2.6" fill="#241913"/>
+          <path d="M55 60 Q60 65 65 60" stroke="#b8292f" stroke-width="2.2" fill="none"/>
+          ${hero.hat === 'gat' ? `
+            <ellipse cx="60" cy="36" rx="34" ry="7" fill="#1f2937"/>
+            <rect x="44" y="14" width="32" height="22" rx="4" fill="#111827"/>
+          ` : hero.hat === 'headband' ? `
+            <rect x="38" y="31" width="44" height="10" rx="3" fill="#b91c1c"/>
+          ` : hero.hat === 'crown' ? `
+            <polygon points="38,34 46,16 60,29 74,16 82,34" fill="#facc15" stroke="#92400e" stroke-width="2"/>
+          ` : `
+            <path d="M40 42 Q60 22 80 42" fill="#1f2937"/>
+          `}
+          <rect x="78" y="10" width="32" height="28" rx="8" fill="#241913" stroke="${hero.accent}" stroke-width="2"/>
+          <text x="94" y="30" text-anchor="middle" fill="#fde047" font-size="16" font-weight="900">${hero.symbol}</text>
+        </svg>
+      `;
+    }
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) state = { ...state, ...JSON.parse(raw) };
+      } catch (e) {}
+    }
+
+    function getActiveHero() {
+      return CHARACTERS.find(c => c.id === state.activeHeroId) || CHARACTERS[0];
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
+    }
+
+    function openModal(id) {
+      if (id === 'starter-modal') renderStarterModal();
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+    }
+
+    function switchView(view) {
+      ['battle', 'codex', 'shop'].forEach(v => {
+        document.getElementById(`view-${v}`).classList.toggle('hidden', v !== view);
+        const btn = document.getElementById(`nav-${v}`);
+        btn.className = v === view
+          ? 'px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-[#b8292f] text-white border border-[#fde047]/60'
+          : 'px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-[#3b2920] text-[#fff8eb] hover:bg-[#4e372b]';
+      });
+      if (view === 'codex') renderCodex();
+      if (view === 'shop') renderShop();
+    }
+
+    function selectHero(id) {
+      if (!state.unlockedIds.includes(id)) return;
+      state.activeHeroId = id;
+      state.hasChosenStarter = true;
+      saveState();
+      updateHUD();
+      renderCodex();
+      renderShop();
+      closeModal('starter-modal');
+      const hero = getActiveHero();
+      showToast(`${hero.symbol} ${hero.name} 영웅이 단독 출전합니다!`);
+    }
+
+    function buyHero(id) {
+      const hero = CHARACTERS.find(c => c.id === id);
+      if (!hero || state.unlockedIds.includes(id)) return;
+      if (hero.requiresMaster && !state.masterCleared) {
+        showToast('먼저 이차방정식 최고난도를 클리어하세요!');
+        return;
+      }
+      if (state.coins < hero.price) {
+        showToast('상평통보가 부족합니다!');
+        return;
+      }
+      state.coins -= hero.price;
+      state.unlockedIds.push(id);
+      state.activeHeroId = id;
+      saveState();
+      updateHUD();
+      renderShop();
+      renderCodex();
+      showToast(`🎉 ${hero.symbol} ${hero.name} 영입 및 대표 출전!`);
+    }
+
+    function setEquationType(type) {
+      state.eqType = type;
+      if (type === 'linear' && state.mode === 'master') {
+        state.mode = 'real';
+        showToast('최고난도는 이차방정식 전용이라 실전 모드로 전환했습니다.');
+      }
+      saveState();
+      syncControls();
+      generateNewQuestion();
+    }
+
+    function setMode(mode) {
+      if (mode === 'master') state.eqType = 'quadratic';
+      state.mode = mode;
+      saveState();
+      syncControls();
+      generateNewQuestion();
+    }
+
+    function setDifficulty(diff) {
+      state.difficulty = diff;
+      saveState();
+      syncControls();
+      generateNewQuestion();
+    }
+
+    function setShopFilter(filter) {
+      state.shopFilter = filter;
+      document.querySelectorAll('.shop-filter').forEach(btn => {
+        const active = btn.dataset.filter === filter;
+        btn.className = active
+          ? 'shop-filter px-3 py-1.5 rounded-xl text-xs font-bold bg-[#fde047] text-[#241612]'
+          : 'shop-filter px-3 py-1.5 rounded-xl text-xs font-bold bg-white/15 text-white';
+      });
+      renderShop();
+    }
+
+    function syncControls() {
+      const setBtn = (id, active) => {
+        const el = document.getElementById(id);
+        el.className = el.className.replace(/bg-\S+|text-\S+|border-\S+/g, '').trim();
+        el.className += active
+          ? ' py-2 px-2 rounded-xl font-bold text-xs sm:text-sm border-2 border-[#b8292f] bg-[#b8292f] text-white'
+          : ' py-2 px-2 rounded-xl font-bold text-xs sm:text-sm border-2 border-[#d4ba94] bg-white text-[#241913]';
+      };
+
+      setBtn('eq-linear', state.eqType === 'linear');
+      setBtn('eq-quadratic', state.eqType === 'quadratic');
+      setBtn('mode-practice', state.mode === 'practice');
+      setBtn('mode-real', state.mode === 'real');
+      setBtn('mode-master', state.mode === 'master');
+
+      ['low', 'mid', 'high', 'master'].forEach(d => {
+        const el = document.getElementById(`diff-${d}`);
+        const active = state.difficulty === d;
+        el.className = active
+          ? 'py-2 px-1 rounded-xl font-bold text-xs border-2 border-[#d99b1e] bg-[#241612] text-[#fde047]'
+          : 'py-2 px-1 rounded-xl font-bold text-xs border-2 border-[#d4ba94] bg-white text-[#241913]';
+      });
+
+      const eqLabel = state.eqType === 'linear' ? '일차방정식' : '이차방정식';
+      const modeLabel = state.mode === 'practice' ? '연습(도형)' : (state.mode === 'master' ? '최고난도' : '실전(숫자)');
+      const diffLabel = { low: '하(+15냥)', mid: '중(+25냥)', high: '상(+40냥)', master: '극(+75냥)' }[state.difficulty];
+      const modeBonus = state.mode === 'master' ? 35 : (state.mode === 'real' ? 10 : 0);
+      document.getElementById('stage-summary').textContent =
+        `현재 선택: ${eqLabel} · ${modeLabel} · 난이도 ${diffLabel} (모드 보너스 +${modeBonus}냥)`;
+    }
+
+    function updateHUD() {
+      const hero = getActiveHero();
+      const meta = RARITY_META[hero.rarity];
+      document.getElementById('hud-coins').textContent = state.coins.toLocaleString();
+      document.getElementById('hud-hero-svg').innerHTML = renderHeroSVG(hero);
+      document.getElementById('hud-hero-title').textContent = `${hero.symbol} ${hero.name}`;
+      document.getElementById('hud-hero-perk').textContent = `${hero.quote} · ${hero.perkDesc}`;
+      document.getElementById('hud-hero-rarity').textContent = meta.label;
+      document.getElementById('hud-hero-rarity').style.background = meta.badge;
+      document.getElementById('hud-hero-rarity').className = 'px-2.5 py-0.5 rounded-full text-xs font-bold text-white';
+      document.getElementById('hud-stats').textContent = `${state.correctCount} / ${state.wrongCount}`;
+      document.getElementById('hud-master-badge').textContent = state.masterCleared ? '최고난도 클리어 ✔' : '최고난도 미클리어';
+    }
+
+    function randInt(min, max) {
+      return Math.floor(Math.random() * (max - min + 1)) + min;
+    }
+
+    function buildQuestion() {
+      const diffMult = { low: 1, mid: 2, high: 3, master: 4 }[state.difficulty];
+
+      if (state.eqType === 'linear') {
+        if (state.mode === 'practice') {
+          // 도형 문제: 직사각형 둘레 또는 선분 분할
+          const x = randInt(2 + diffMult, 8 + diffMult * 2);
+          const add = randInt(2, 6 + diffMult);
+          const width = x + add;
+          const height = randInt(3, 6 + diffMult);
+          const perimeter = 2 * (width + height);
+
+          return {
+            isQuadratic: false,
+            answers: [x],
+            displayAns: `${x}`,
+            badge: `일차방정식 · 연습(도형) · ${state.difficulty.toUpperCase()}`,
+            hint: `둘레 = 2 × (가로 + 세로) 입니다. 2 × ((x + ${add}) + ${height}) = ${perimeter} 에서 x를 구하세요.`,
+            explanation: `2(x + ${add + height}) = ${perimeter} → x + ${add + height} = ${perimeter / 2} → <strong>x = ${x}</strong>`,
+            visualHTML: `
+              <p class="text-xs sm:text-sm font-bold text-[#1f4f73] mb-2">직사각형 둘레가 <strong>${perimeter}</strong>일 때, x를 구하시오.</p>
+              <svg viewBox="0 0 320 130" class="w-full max-w-sm">
+                <rect x="65" y="25" width="190" height="75" rx="6" fill="#e0f2fe" stroke="#1f4f73" stroke-width="3"/>
+                <text x="160" y="18" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">가로: x + ${add}</text>
+                <text x="48" y="67" text-anchor="end" font-size="14" font-weight="bold" fill="#0f172a">세로: ${height}</text>
+                <text x="160" y="122" text-anchor="middle" font-size="13" font-weight="bold" fill="#b8292f">둘레 = ${perimeter}</text>
+              </svg>
+            `
+          };
+        } else {
+          // 실전 숫자 문제
+          const x = randInt(2, 12 + diffMult * 2);
+          const a = randInt(2, 4 + diffMult);
+          const b = randInt(1, 10 + diffMult * 2);
+          const c = a * x + b;
+          return {
+            isQuadratic: false,
+            answers: [x],
+            displayAns: `${x}`,
+            badge: `일차방정식 · 실전(숫자) · ${state.difficulty.toUpperCase()}`,
+            hint: `양변에서 ${b}를 뺀 뒤 ${a}로 나누세요.`,
+            explanation: `${a}x = ${c - b} → <strong>x = ${x}</strong>`,
+            visualHTML: `
+              <div class="text-xs text-[#6d5543] font-bold">다음 일차방정식의 해 x를 구하시오.</div>
+              <div class="font-batang text-4xl font-bold text-[#241913] my-3">${a}x + ${b} = ${c}</div>
+            `
+          };
+        }
+      } else {
+        // 이차방정식
+        let r1 = randInt(1, 5 + diffMult);
+        let r2 = randInt(2, 6 + diffMult);
+        if (r1 === r2) r2 += 1;
+        if (r1 > r2) [r1, r2] = [r2, r1];
+
+        if (state.mode === 'practice') {
+          // 도형 넓이 문제: (x + r1)(x + r2) 형태 대신 x² - (r1+r2)x + r1*r2 = 0 시각 도형
+          const area = r1 * r2;
+          const sum = r1 + r2;
+          return {
+            isQuadratic: true,
+            answers: [r1, r2],
+            displayAns: `${r1}, ${r2}`,
+            badge: `이차방정식 · 연습(도형) · ${state.difficulty.toUpperCase()}`,
+            hint: `두 변의 합이 ${sum}, 곱이 ${area}가 되는 두 근을 모두 고르세요.`,
+            explanation: `(x - ${r1})(x - ${r2}) = 0 → <strong>x = ${r1}, ${r2}</strong>`,
+            visualHTML: `
+              <p class="text-xs sm:text-sm font-bold text-[#6d28d9] mb-2">도형 조건: x² - ${sum}x + ${area} = 0 의 두 근을 모두 고르시오.</p>
+              <svg viewBox="0 0 320 120" class="w-full max-w-sm">
+                <rect x="40" y="20" width="110" height="75" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2.5"/>
+                <text x="95" y="63" text-anchor="middle" font-size="18" font-weight="bold" fill="#4c1d95">x²</text>
+                <rect x="165" y="20" width="115" height="75" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+                <text x="222" y="54" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">합: ${sum}</text>
+                <text x="222" y="75" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">곱: ${area}</text>
+              </svg>
+            `
+          };
+        } else if (state.mode === 'real') {
+          const sum = r1 + r2;
+          const prod = r1 * r2;
+          return {
+            isQuadratic: true,
+            answers: [r1, r2],
+            displayAns: `${r1}, ${r2}`,
+            badge: `이차방정식 · 실전(숫자) · ${state.difficulty.toUpperCase()}`,
+            hint: `곱해서 ${prod}, 더해서 ${sum}이 되는 두 수를 찾으세요.`,
+            explanation: `(x - ${r1})(x - ${r2}) = 0 → <strong>x = ${r1}, ${r2}</strong>`,
+            visualHTML: `
+              <div class="text-xs text-[#6d5543] font-bold">다음 이차방정식의 두 근을 모두 선택/입력하시오.</div>
+              <div class="font-batang text-4xl font-bold text-[#241913] my-3">x² - ${sum}x + ${prod} = 0</div>
+            `
+          };
+        } else {
+          // 최고난도 (전설 ∞ 해금 조건)
+          const a = randInt(2, 3);
+          const b = a * (r1 + r2);
+          const c = a * r1 * r2;
+          return {
+            isQuadratic: true,
+            isMaster: true,
+            answers: [r1, r2],
+            displayAns: `${r1}, ${r2}`,
+            badge: `👑 이차방정식 · 최고난도 (전설 ∞ 해금)`,
+            hint: `양변을 ${a}로 먼저 나누면 x² - ${r1 + r2}x + ${r1 * r2} = 0 이 됩니다.`,
+            explanation: `${a}(x - ${r1})(x - ${r2}) = 0 → <strong>x = ${r1}, ${r2}</strong>`,
+            visualHTML: `
+              <span class="px-3 py-0.5 rounded-full bg-[#4b2e39] text-[#fde047] text-xs font-bold mb-1">전설의 시련</span>
+              <div class="font-batang text-4xl font-bold text-[#4b2e39] my-2">${a}x² - ${b}x + ${c} = 0</div>
+              <div class="text-xs text-[#b45309] font-bold">클리어 시 무한대(∞) 영입 조건 달성!</div>
+            `
+          };
+        }
+      }
+    }
+
+    function generateNewQuestion() {
+      const q = buildQuestion();
+      battle.question = q;
+      battle.hintUsed = false;
+      battle.answered = false;
+
+      document.getElementById('question-badge').textContent = q.badge;
+      document.getElementById('question-visual').innerHTML = q.visualHTML;
+      document.getElementById('hint-box').classList.add('hidden');
+      document.getElementById('hint-box').innerHTML = `💡 ${q.hint}`;
+      document.getElementById('feedback-box').classList.add('hidden');
+      document.getElementById('answer-input').value = '';
+
+      // 객관식 보기 생성
+      const grid = document.getElementById('choices-grid');
+      grid.innerHTML = '';
+      const pool = new Set([q.displayAns]);
+      while (pool.size < 4) {
+        if (q.isQuadratic) {
+          const a = randInt(1, 8);
+          let b = randInt(2, 9);
+          if (a === b) b += 1;
+          pool.add(`${Math.min(a, b)}, ${Math.max(a, b)}`);
+        } else {
+          pool.add(`${randInt(1, 18)}`);
+        }
+      }
+      [...pool].sort(() => Math.random() - 0.5).forEach(opt => {
+        const btn = document.createElement('button');
+        btn.className = 'joseon-btn py-2.5 px-3 rounded-xl bg-white border-2 border-[#b99768] font-bold text-sm text-[#241913] hover:bg-[#fef3c7]';
+        btn.textContent = q.isQuadratic ? `x = ${opt}` : `x = ${opt}`;
+        btn.onclick = () => checkAnswer(opt);
+        grid.appendChild(btn);
+      });
+
+      const enemyNames = state.eqType === 'linear' ? ['등식 도깨비', '이항 요괴'] : ['인수분해 귀신', '전설의 보스'];
+      document.getElementById('enemy-name').textContent = enemyNames[randInt(0, enemyNames.length - 1)];
+      document.getElementById('streak-badge').textContent = `연속 ${battle.streak}콤보`;
+      updateBattleBars();
+    }
+
+    function toggleHint() {
+      battle.hintUsed = true;
+      document.getElementById('hint-box').classList.toggle('hidden');
+    }
+
+    function submitTypedAnswer() {
+      if (battle.answered) return;
+      const raw = document.getElementById('answer-input').value.trim();
+      if (!raw) return showToast('답을 입력하세요!');
+      const normalized = raw.replace(/x\s*=\s*/gi, '').split(',').map(s => Number(s.trim())).filter(n => !Number.isNaN(n));
+      if (battle.question.isQuadratic) {
+        if (normalized.length !== 2) return showToast('두 근을 쉼표로 구분해 입력하세요 (예: 2, 5)');
+        normalized.sort((a, b) => a - b);
+        checkAnswer(`${normalized[0]}, ${normalized[1]}`);
+      } else {
+        checkAnswer(`${normalized[0]}`);
+      }
+    }
+
+    function computeReward(q) {
+      const hero = getActiveHero();
+      const base = DIFF_REWARD[state.difficulty];
+      const modeBonus = state.mode === 'master' ? 35 : (state.mode === 'real' ? 10 : 0);
+      let heroBonus = 0;
+      let mult = 1;
+      const reasons = [];
+
+      if (hero.perkType === 'flat_5') { heroBonus += 5; reasons.push('파이 +5'); }
+      if (hero.perkType === 'flat_18') { heroBonus += 18; reasons.push('람다 +18'); }
+      if (hero.perkType === 'hint_bonus' && battle.hintUsed) { heroBonus += 5; reasons.push('루트 힌트 +5'); }
+      if (hero.perkType === 'dmg_plus' && state.mode !== 'practice') { heroBonus += 6; reasons.push('시그마 +6'); }
+      if (hero.perkType === 'quad_bonus' && q.isQuadratic) { heroBonus += 10; reasons.push('± +10'); }
+      if (hero.perkType === 'practice_bonus' && state.mode === 'practice') { heroBonus += 12; reasons.push('∠ +12'); }
+      if (hero.perkType === 'real_bonus' && state.mode === 'real') { heroBonus += 15; reasons.push('Δ +15'); }
+      if (hero.perkType === 'shield') { heroBonus += 8; reasons.push('θ +8'); }
+      if (hero.perkType === 'streak_3') { const b = battle.streak * 4; heroBonus += b; reasons.push(`∫ 콤보 +${b}`); }
+      if (hero.perkType === 'x2_every_3' && battle.streak % 3 === 0) { mult *= 2; reasons.push('eˣ ×2'); }
+      if (hero.perkType === 'legend_x2') { mult *= 2; reasons.push('∞ 전설 ×2'); }
+
+      const total = (base + modeBonus + heroBonus) * mult;
+      return { base, modeBonus, heroBonus, mult, total, reasons };
+    }
+
+    function checkAnswer(candidate) {
+      if (battle.answered) return;
+      battle.answered = true;
+
+      const q = battle.question;
+      const isCorrect = candidate === q.displayAns;
+      const fb = document.getElementById('feedback-box');
+      const title = document.getElementById('feedback-title');
+      const exp = document.getElementById('feedback-exp');
+      const hero = getActiveHero();
+
+      fb.classList.remove('hidden');
+
+      if (isCorrect) {
+        state.correctCount += 1;
+        battle.streak += 1;
+        const dmg = 35 + (hero.perkType === 'dmg_plus' ? 15 : 0) + (hero.perkType === 'legend_x2' ? 30 : 0);
+        battle.enemyHp = Math.max(0, battle.enemyHp - dmg);
+        if (battle.enemyHp === 0) battle.enemyHp = battle.enemyMaxHp;
+
+        let firstMaster = false;
+        if (q.isMaster && !state.masterCleared) {
+          state.masterCleared = true;
+          firstMaster = true;
+        }
+
+        const reward = computeReward(q);
+        state.coins += reward.total;
+        saveState();
+        updateHUD();
+
+        fb.className = 'rounded-2xl p-4 border-2 border-[#236b56] bg-[#ecfdf5] space-y-2';
+        title.className = 'font-brush text-2xl text-[#236b56]';
+        title.textContent = firstMaster
+          ? `👑 최고난도 돌파! 전설 ∞ 해금 & +${reward.total}냥!`
+          : `⚔️ 정답! 상평통보 +${reward.total}냥 획득!`;
+        exp.innerHTML = q.explanation;
+
+        document.getElementById('reward-hero-svg').innerHTML = renderHeroSVG(hero);
+        document.getElementById('reward-breakdown').innerHTML = `
+          <div>기본(${state.difficulty.toUpperCase()}): <strong>+${reward.base}냥</strong> · 모드: <strong>+${reward.modeBonus}냥</strong></div>
+          <div>영웅 보너스: <strong>+${reward.heroBonus}냥</strong> · 배율: <strong>×${reward.mult}</strong></div>
+          <div class="text-base font-black text-[#b8292f] pt-1">총 획득: +${reward.total}냥</div>
+          ${reward.reasons.length ? `<div class="text-xs text-[#6d5543]">(${reward.reasons.join(', ')})</div>` : ''}
+          ${firstMaster ? '<div class="text-xs font-bold text-[#92400e]">🎉 이차방정식 최고난도 클리어 달성! 상점에서 ∞ 무한대를 확인하세요.</div>' : ''}
+        `;
+        document.getElementById('reopen-reward-btn').classList.remove('hidden');
+        openModal('reward-modal');
+      } else {
+        state.wrongCount += 1;
+        battle.streak = 0;
+        const rawDmg = 20;
+        const dmg = hero.perkType === 'shield' ? Math.ceil(rawDmg * 0.5) : rawDmg;
+        battle.playerHp = Math.max(10, battle.playerHp - dmg);
+        saveState();
+        updateHUD();
+
+        document.getElementById('question-card').classList.add('shake');
+        setTimeout(() => document.getElementById('question-card').classList.remove('shake'), 400);
+
+        fb.className = 'rounded-2xl p-4 border-2 border-[#b8292f] bg-[#fef2f2] space-y-2';
+        title.className = 'font-brush text-2xl text-[#b8292f]';
+        title.textContent = `💥 오답! 체력 -${dmg} (정답: x = ${q.displayAns})`;
+        exp.innerHTML = q.explanation;
+        document.getElementById('reopen-reward-btn').classList.add('hidden');
+      }
+
+      document.getElementById('streak-badge').textContent = `연속 ${battle.streak}콤보`;
+      updateBattleBars();
+    }
+
+    function updateBattleBars() {
+      document.getElementById('enemy-hp-text').textContent = `${battle.enemyHp} / ${battle.enemyMaxHp}`;
+      document.getElementById('enemy-hp-bar').style.width = `${(battle.enemyHp / battle.enemyMaxHp) * 100}%`;
+      document.getElementById('player-hp-text').textContent = `${battle.playerHp} / ${battle.playerMaxHp}`;
+      document.getElementById('player-hp-bar').style.width = `${(battle.playerHp / battle.playerMaxHp) * 100}%`;
+    }
+
+    function renderStarterModal() {
+      const starters = CHARACTERS.filter(c => c.rarity === 'starter');
+      document.getElementById('starter-grid').innerHTML = starters.map(h => `
+        <div class="hanji-card rarity-starter p-4 flex flex-col justify-between text-center">
+          <div>
+            <div class="w-24 h-24 mx-auto">${renderHeroSVG(h)}</div>
+            <h3 class="font-brush text-2xl mt-2">${h.symbol} ${h.name}</h3>
+            <p class="text-xs font-bold text-[#236b56]">${h.role}</p>
+            <p class="text-xs italic font-batang text-[#5c4332] mt-1">${h.quote}</p>
+            <p class="text-xs bg-white/85 rounded-xl p-2 mt-2 border border-[#c8ab82]">${h.perkDesc}</p>
+          </div>
+          <button onclick="selectHero('${h.id}')" class="joseon-btn mt-4 w-full py-2.5 rounded-xl bg-[#236b56] text-white font-bold text-sm">
+            ${state.activeHeroId === h.id ? '현재 대표 출전 중 ✔' : '이 영웅으로 출전'}
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function renderCodex() {
+      document.getElementById('codex-grid').innerHTML = CHARACTERS.map(h => {
+        const owned = state.unlockedIds.includes(h.id);
+        const active = state.activeHeroId === h.id;
+        const meta = RARITY_META[h.rarity];
+        return `
+          <div class="hanji-card ${meta.cls} p-4 flex flex-col justify-between ${owned ? '' : 'opacity-70'}">
+            <div>
+              <div class="flex justify-between items-center mb-2">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold text-white" style="background:${meta.badge}">${meta.label}</span>
+                <span class="text-xs font-bold">${owned ? '보유 중' : '미보유'}</span>
+              </div>
+              <div class="w-24 h-24 mx-auto">${renderHeroSVG(h)}</div>
+              <h3 class="font-brush text-2xl text-center mt-1">${h.symbol} ${h.name}</h3>
+              <p class="text-xs text-center text-[#5c4332] font-bold">${h.role}</p>
+              <p class="text-xs bg-white/85 rounded-xl p-2.5 mt-2 border border-[#c8ab82]">${h.perkDesc}</p>
+            </div>
+            <div class="mt-3">
+              ${owned
+                ? `<button onclick="selectHero('${h.id}')" ${active ? 'disabled' : ''} class="joseon-btn w-full py-2 rounded-xl text-xs font-bold ${active ? 'bg-[#8c7355] text-white' : 'bg-[#236b56] text-white'}">${active ? '대표 출전 중 ✔' : '대표로 장착'}</button>`
+                : `<button onclick="switchView('shop')" class="joseon-btn w-full py-2 rounded-xl text-xs font-bold bg-[#d99b1e] text-[#241612]">상점에서 확인</button>`
+              }
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderShop() {
+      const list = CHARACTERS.filter(c => state.shopFilter === 'all' || c.rarity === state.shopFilter);
+      document.getElementById('shop-grid').innerHTML = list.map(h => {
+        const owned = state.unlockedIds.includes(h.id);
+        const active = state.activeHeroId === h.id;
+        const meta = RARITY_META[h.rarity];
+        const masterOk = !h.requiresMaster || state.masterCleared;
+        const canBuy = state.coins >= h.price && masterOk;
+
+        let reqHTML = '';
+        if (h.requiresMaster && !owned) {
+          reqHTML = `
+            <div class="bg-[#fffbeb] border border-[#d99b1e] rounded-xl p-2.5 mt-2 text-xs space-y-1">
+              <div class="font-bold text-[#92400e]">👑 전설 해금 조건</div>
+              <div class="${state.masterCleared ? 'text-[#15803d] font-bold' : 'text-[#b8292f] font-bold'}">
+                ① 이차방정식 최고난도 클리어 ${state.masterCleared ? '✔' : '🔒'}
+              </div>
+              <div class="${state.coins >= h.price ? 'text-[#15803d] font-bold' : 'text-[#b8292f] font-bold'}">
+                ② 상평통보 ${state.coins.toLocaleString()} / ${h.price.toLocaleString()}냥
+              </div>
+            </div>
+          `;
+        }
+
+        let btnHTML = '';
+        if (owned) {
+          btnHTML = `<button onclick="selectHero('${h.id}')" ${active ? 'disabled' : ''} class="joseon-btn w-full py-2.5 rounded-xl text-xs font-bold ${active ? 'bg-[#8c7355] text-white' : 'bg-[#236b56] text-white'}">${active ? '대표 출전 중 ✔' : '대표로 교체'}</button>`;
+        } else if (h.requiresMaster && !state.masterCleared) {
+          btnHTML = `<button onclick="switchView('battle'); setMode('master');" class="joseon-btn w-full py-2.5 rounded-xl text-xs font-bold bg-[#4b2e39] text-[#fde047]">👑 최고난도 도전하러 가기</button>`;
+        } else {
+          btnHTML = `<button onclick="buyHero('${h.id}')" ${!canBuy ? 'disabled' : ''} class="joseon-btn w-full py-2.5 rounded-xl text-xs font-bold ${canBuy ? 'bg-[#d99b1e] text-[#241612]' : 'bg-gray-400 text-white'}">${canBuy ? `🪙 ${h.price.toLocaleString()}냥으로 영입` : `상평통보 부족 (${h.price.toLocaleString()}냥)`}</button>`;
+        }
+
+        return `
+          <div class="hanji-card ${meta.cls} p-4 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-center mb-2">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold text-white" style="background:${meta.badge}">${meta.label}</span>
+                <span class="text-xs font-black text-[#b45309]">${h.price === 0 ? '기본 무료' : `${h.price.toLocaleString()}냥`}</span>
+              </div>
+              <div class="w-24 h-24 mx-auto">${renderHeroSVG(h)}</div>
+              <h3 class="font-brush text-2xl text-center mt-1">${h.symbol} ${h.name}</h3>
+              <p class="text-xs text-center italic font-batang text-[#5c4332]">${h.quote}</p>
+              <p class="text-xs bg-white/85 rounded-xl p-2.5 mt-2 border border-[#c8ab82]">${h.perkDesc}</p>
+              ${reqHTML}
+            </div>
+            <div class="mt-3">${btnHTML}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function resetProgress() {
+      localStorage.removeItem(STORAGE_KEY);
+      state = {
+        coins: 50,
+        activeHeroId: 'root',
+        unlockedIds: ['root'],
+        hasChosenStarter: false,
+        masterCleared: false,
+        correctCount: 0,
+        wrongCount: 0,
+        eqType: 'linear',
+        mode: 'practice',
+        difficulty: 'low',
+        shopFilter: 'all'
+      };
+      battle.streak = 0;
+      battle.enemyHp = battle.enemyMaxHp;
+      battle.playerHp = battle.playerMaxHp;
+      syncControls();
+      updateHUD();
+      generateNewQuestion();
+      openModal('starter-modal');
+      showToast('진행 기록이 초기화되었습니다.');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      loadState();
+      syncControls();
+      updateHUD();
+      generateNewQuestion();
+      if (!state.hasChosenStarter) openModal('starter-modal');
+    });
+  </script>
+<script>
+    if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+      window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+    }
+  </script>
+<!-- 눈 지킴이: 20-20-20 눈 쉬기, 깜빡임 알림, 따뜻한 화면 (모든 게임 공통) -->
+<style id="kkeye-css">
+#kkeye-tint{position:fixed;inset:0;pointer-events:none;z-index:2147482000;transition:background .6s}
+#kkeye-tint.w{mix-blend-mode:multiply}
+#kkeye-dim{position:fixed;inset:0;pointer-events:none;z-index:2147482001;background:#000;opacity:0;transition:opacity .6s}
+#kkeye-btn{position:fixed;left:10px;bottom:10px;width:40px;height:40px;border-radius:50%;border:2px solid #fff;background:#8fd3b6;box-shadow:0 2px 8px rgba(0,0,0,.25);z-index:2147482500;opacity:.6;padding:0;cursor:pointer;touch-action:none;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}
+#kkeye-btn:hover{opacity:1}
+#kkeye-btn svg{width:28px;height:28px;pointer-events:none}
+#kkeye-toast{position:fixed;left:50%;top:12px;transform:translate(-50%,-200%);opacity:0;background:#fffaf0;color:#5a4a3a;border:3px solid #8fd3b6;border-radius:18px;padding:8px 16px;font:bold 16px/1.3 system-ui,sans-serif;z-index:2147482600;box-shadow:0 4px 14px rgba(0,0,0,.2);transition:transform .4s;pointer-events:none;display:flex;align-items:center;gap:8px;max-width:92vw}
+#kkeye-toast.on{transform:translate(-50%,0);opacity:1}
+#kkeye-toast svg{width:34px;height:34px;flex:none}
+.kkeye-ov{position:fixed;inset:0;z-index:2147482700;display:none;align-items:center;justify-content:center;background:rgba(40,60,50,.55);font-family:system-ui,sans-serif;-webkit-user-select:none;user-select:none}
+.kkeye-ov.on{display:flex}
+.kkeye-card{background:#fffaf0;color:#5a4a3a;border:4px solid #8fd3b6;border-radius:26px;padding:18px 20px;width:min(92vw,400px);max-height:92vh;overflow:auto;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.3);box-sizing:border-box}
+.kkeye-card h2{margin:4px 0 8px;font-size:22px;color:#3e8a6b}
+.kkeye-card p{margin:6px 0;font-size:16px;line-height:1.45}
+.kkeye-card button{font:bold 16px system-ui,sans-serif;border:none;border-radius:14px;padding:10px 16px;margin:5px 3px;cursor:pointer;background:#8fd3b6;color:#fff;box-shadow:0 3px 0 #5fae8c}
+.kkeye-card button.sub{background:#e9e1d4;color:#7a6a5a;box-shadow:0 3px 0 #c9bfae}
+.kkeye-card button.sel{background:#ffb36b;box-shadow:0 3px 0 #d98a3e;color:#fff}
+.kkeye-face{width:120px;height:120px;margin:0 auto}
+.kkeye-ring{position:relative;width:96px;height:96px;margin:6px auto}
+.kkeye-ring svg{width:96px;height:96px;transform:rotate(-90deg)}
+.kkeye-ring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:30px;color:#3e8a6b}
+.kkeye-row{margin:10px 0 4px;font-weight:bold;font-size:15px;text-align:left}
+.kkeye-stars{font-size:15px;color:#d98a3e;margin-top:6px}
+@keyframes kkeyeBlink{0%,42%,50%,92%,100%{transform:scaleY(1)}46%,96%{transform:scaleY(.08)}}
+.kkeye-eye{transform-box:fill-box;transform-origin:center;animation:kkeyeBlink 3s infinite}
+@keyframes kkeyeBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.kkeye-face svg{animation:kkeyeBob 2s ease-in-out infinite}
+</style>
+<script>
+(function(){
+'use strict';
+if(window.__kkEye)return;window.__kkEye=1;
+var KEY='kkEyeCare',S={v:1,warm:0,dim:0,iv:20,blink:1,done:0,day:'',today:0,played:0,last:0,x:null,y:null};
+try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');for(var k in o)if(k in S)S[k]=o[k]}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+var today=new Date().toDateString();if(S.day!==today){S.day=today;S.today=0}
+// 10분 넘게 쉬었다 오면 눈 쉬기 시간을 처음부터 다시 셉니다
+if(Date.now()-S.last>600000)S.played=0;
+var dHid=Object.getOwnPropertyDescriptor(Document.prototype,'hidden');
+function realHidden(){try{return dHid?dHid.get.call(document):document.hidden}catch(e){return false}}
+function face(closed){return '<svg viewBox="0 0 120 120"><ellipse cx="60" cy="112" rx="34" ry="5" fill="rgba(0,0,0,.08)"/><path d="M20 70C20 40 38 22 60 22S100 40 100 70 84 108 60 108 20 100 20 70Z" fill="#c9f0dc" stroke="#6cbf9a" stroke-width="3"/><path d="M38 30C34 18 40 12 46 22M82 30C86 18 80 12 74 22" fill="#c9f0dc" stroke="#6cbf9a" stroke-width="3" stroke-linecap="round"/>'+(closed?'<path d="M38 64Q45 70 52 64M68 64Q75 70 82 64" stroke="#4a3a2a" stroke-width="3.5" fill="none" stroke-linecap="round"/>':'<g class="kkeye-eye"><ellipse cx="45" cy="63" rx="6.5" ry="8" fill="#4a3a2a"/><circle cx="47" cy="60" r="2.4" fill="#fff"/></g><g class="kkeye-eye"><ellipse cx="75" cy="63" rx="6.5" ry="8" fill="#4a3a2a"/><circle cx="77" cy="60" r="2.4" fill="#fff"/></g>')+'<ellipse cx="34" cy="78" rx="7" ry="4" fill="#ffb3c1" opacity=".8"/><ellipse cx="86" cy="78" rx="7" ry="4" fill="#ffb3c1" opacity=".8"/><path d="M55 80Q60 85 65 80" stroke="#4a3a2a" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>'}
+function el(t,id,cls,html){var e=document.createElement(t);if(id)e.id=id;if(cls)e.className=cls;if(html)e.innerHTML=html;document.body.appendChild(e);return e}
+var tint,dim,btn,toast,brk,set,toastT=0;
+function applyFilter(){
+ var w=[0,.10,.20][S.warm]||0;tint.className=w?'w':'';tint.style.background=w?'rgba(255,150,60,'+w+')':'transparent';
+ dim.style.opacity=[0,.15,.3][S.dim]||0;
+}
+function showToast(msg,ms){toast.innerHTML=face(false)+'<span>'+msg+'</span>';toast.classList.add('on');clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove('on')},ms||4000)}
+// ---- 게임 멈추기: 각 게임이 이미 가진 '화면 숨김' 처리(일시정지·저장)를 그대로 씁니다
+var faked=false;
+function fakeHide(on){
+ if(on===faked)return;faked=on;
+ try{
+  if(on){Object.defineProperty(document,'hidden',{configurable:true,get:function(){return true}});Object.defineProperty(document,'visibilityState',{configurable:true,get:function(){return 'hidden'}})}
+  else{delete document.hidden;delete document.visibilityState}
+  document.dispatchEvent(new Event('visibilitychange'));
+ }catch(e){}
+}
+// ---- 눈 쉬기 화면
+var left=0,timer=0,snoozed=false,phase='';
+function ring(){var c=2*Math.PI*42,p=left/20;return '<div class="kkeye-ring"><svg viewBox="0 0 96 96"><circle cx="48" cy="48" r="42" stroke="#e9e1d4" stroke-width="8" fill="none"/><circle cx="48" cy="48" r="42" stroke="#8fd3b6" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="'+c+'" stroke-dashoffset="'+(c*(1-p))+'"/></svg><b>'+left+'</b></div>'}
+function tips(){var t=['창밖이나 멀리 있는 물건(6m쯤)을 바라봐요 🌳','눈을 천천히 꼭 감았다 떠요. 깜빡깜빡!','눈동자를 위·아래·왼쪽·오른쪽으로 굴려 봐요','손바닥을 비벼 따뜻하게 해서 눈 위에 살짝 올려요'];return t[Math.floor((20-left)/5)%t.length]}
+function drawBreak(){
+ if(phase==='ask')brk.firstChild.innerHTML='<div class="kkeye-face">'+face(false)+'</div><h2>눈 쉬는 시간이에요!</h2><p>'+S.iv+'분 동안 열심히 놀았어요.<br>눈이 마르지 않게 20초만 쉬어 가요.</p><p style="font-size:14px;opacity:.8">게임은 멈춰 있어요. 진행은 그대로 저장돼요.</p><button data-a="go">20초 눈 쉬기 👀</button>'+(snoozed?'':'<button class="sub" data-a="snooze">2분만 더 할래요</button>');
+ else if(phase==='run')brk.firstChild.innerHTML='<div class="kkeye-face">'+face(left%5>=3)+'</div><h2>먼 곳을 바라봐요</h2>'+ring()+'<p>'+tips()+'</p>';
+ else brk.firstChild.innerHTML='<div class="kkeye-face">'+face(false)+'</div><h2>눈이 개운해졌어요! ✨</h2><p>오늘 눈 쉬기 <b>'+S.today+'번</b> 했어요.</p><div class="kkeye-stars">'+'⭐'.repeat(Math.min(S.today,10))+'</div><button data-a="back">다시 놀러 가기</button>';
+}
+function openBreak(){if(brk.classList.contains('on'))return;closeSet();fakeHide(true);phase='ask';drawBreak();brk.classList.add('on')}
+function startCount(){phase='run';left=20;drawBreak();clearInterval(timer);timer=setInterval(function(){left--;if(left<=0){clearInterval(timer);S.done++;S.today++;S.played=0;save();phase='end'}drawBreak()},1000)}
+function closeBreak(){clearInterval(timer);brk.classList.remove('on');phase='';fakeHide(false)}
+// ---- 설정 화면
+function opt(name,vals,labels,cur){var h='<div class="kkeye-row">'+name+'</div><div>';for(var i=0;i<vals.length;i++)h+='<button class="sub'+(vals[i]===cur?' sel':'')+'" data-s="'+name+'|'+vals[i]+'">'+labels[i]+'</button>';return h+'</div>'}
+function drawSet(){var m=Math.max(0,Math.ceil((S.iv*60-S.played)/60));set.firstChild.innerHTML='<div class="kkeye-face" style="width:80px;height:80px">'+face(false)+'</div><h2>눈 지킴이</h2><p style="font-size:14px">다음 눈 쉬기까지 약 <b>'+m+'분</b> · 오늘 '+S.today+'번 쉬었어요</p>'+opt('따뜻한 화면',[0,1,2],['끔','조금','많이'],S.warm)+opt('화면 어둡게',[0,1,2],['끔','조금','많이'],S.dim)+opt('눈 쉬는 간격',[15,20,30],['15분','20분','30분'],S.iv)+opt('깜빡임 알림',[1,0],['켬','끔'],S.blink)+'<p style="font-size:13px;opacity:.85;text-align:left;margin-top:12px">💡 화면은 눈에서 팔 길이만큼 떨어뜨리고, 방은 밝게 켜 두면 눈이 덜 피곤해요.</p><button data-a="now">지금 눈 쉬기</button><button class="sub" data-a="close">닫기</button>'}
+function openSet(){if(brk.classList.contains('on'))return;fakeHide(true);drawSet();set.classList.add('on')}
+function closeSet(){if(!set.classList.contains('on'))return;set.classList.remove('on');fakeHide(false)}
+function init(){
+ tint=el('div','kkeye-tint');dim=el('div','kkeye-dim');toast=el('div','kkeye-toast');
+ btn=el('button','kkeye-btn','',face(false));btn.setAttribute('aria-label','눈 지킴이');btn.title='눈 지킴이';
+ brk=el('div','kkeye-brk','kkeye-ov','<div class="kkeye-card"></div>');
+ set=el('div','kkeye-set','kkeye-ov','<div class="kkeye-card"></div>');
+ [brk,set,btn,toast].forEach(function(e){['pointerdown','pointerup','touchstart','touchend','mousedown','mouseup','click','keydown'].forEach(function(t){e.addEventListener(t,function(ev){ev.stopPropagation()})})});
+ brk.addEventListener('click',function(e){var a=e.target.getAttribute('data-a');if(a==='go')startCount();else if(a==='snooze'){snoozed=true;S.played=Math.max(0,S.iv*60-120);save();closeBreak()}else if(a==='back'){snoozed=false;closeBreak()}});
+ set.addEventListener('click',function(e){var a=e.target.getAttribute('data-a'),s=e.target.getAttribute('data-s');
+  if(s){var p=s.split('|'),v=+p[1];if(p[0]==='따뜻한 화면')S.warm=v;else if(p[0]==='화면 어둡게')S.dim=v;else if(p[0]==='눈 쉬는 간격')S.iv=v;else S.blink=v;save();applyFilter();drawSet()}
+  else if(a==='close'||e.target===set)closeSet();else if(a==='now'){closeSet();openBreak()}});
+ // 눈 버튼: 누르면 설정, 끌면 자리 옮기기
+ var dx=0,dy=0,sx=0,sy=0,drag=false,down=false;
+ function place(){if(S.x==null)return;var x=Math.min(Math.max(0,S.x),innerWidth-44),y=Math.min(Math.max(0,S.y),innerHeight-44);btn.style.left=x+'px';btn.style.top=y+'px';btn.style.bottom='auto'}
+ place();addEventListener('resize',place);
+ // 처음엔 왼쪽 아래에 두되, 게임 단추와 겹치면 위로 비켜 앉습니다(화면이 바뀔 때마다 다시 살핌)
+ function busy(b){for(var i=0;i<9;i++){var e=document.elementFromPoint(12+(i%3)*18,innerHeight-b-4-Math.floor(i/3)*16);for(var n=e;n&&n!==document.body;n=n.parentElement){if(/^(BUTTON|A|INPUT|SELECT|CANVAS)$/.test(n.tagName)&&n.tagName!=='CANVAS'||n.onclick||getComputedStyle(n).cursor==='pointer')return true}}return false}
+ function dodge(){if(S.x!=null||down)return;var pe=btn.style.pointerEvents;btn.style.pointerEvents='none';var y=10;for(var b=10;b<innerHeight*.6;b+=50){if(!busy(b)){y=b;break}}btn.style.bottom=y+'px';btn.style.pointerEvents=pe}
+ setTimeout(dodge,800);setInterval(dodge,2500);
+ btn.addEventListener('pointerdown',function(e){down=true;drag=false;sx=e.clientX;sy=e.clientY;var r=btn.getBoundingClientRect();dx=e.clientX-r.left;dy=e.clientY-r.top;try{btn.setPointerCapture(e.pointerId)}catch(_){}});
+ btn.addEventListener('pointermove',function(e){if(!down)return;if(!drag&&Math.abs(e.clientX-sx)+Math.abs(e.clientY-sy)>8)drag=true;if(drag){S.x=e.clientX-dx;S.y=e.clientY-dy;place()}});
+ btn.addEventListener('pointerup',function(){if(!down)return;down=false;if(drag)save();else openSet()});
+ btn.addEventListener('pointercancel',function(){down=false});
+ applyFilter();
+ var since=0;
+ setInterval(function(){
+  if(realHidden()||brk.classList.contains('on')||set.classList.contains('on'))return;
+  S.played++;S.last=Date.now();since++;if(S.played%10===0)save();
+  var due=S.iv*60;
+  if(S.played===due-10)showToast('10초 뒤에 눈 쉬는 시간이에요 👀',5000);
+  if(S.played>=due){openBreak();return}
+  if(S.blink&&since>=300){since=0;showToast('눈을 천천히 깜빡깜빡! 👁️',3500)}
+ },1000);
+}
+if(document.body)init();else document.addEventListener('DOMContentLoaded',init);
+})();
+</script>
+</body>
+</html>

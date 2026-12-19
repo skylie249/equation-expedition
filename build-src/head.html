@@ -1,0 +1,25 @@
+<meta name="theme-color" content="#241612" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="방정식 원정대" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <script src="https://games.nexalab.app/playtime.js" charset="utf-8" defer></script>
+  <style>/*@@TAILWIND@@*/</style>
+  <script>
+    // 저장 버전: 새 버전이 나와도 진행은 그대로 두고, 저장 형식이 바뀐 부분만 MIGRATE에서 고쳐요.
+    // 예) MIGRATE[2] = s => { delete s.oldField; }  그리고 SAVE_V = 2
+    (function () {
+      var KEY = 'equation_expedition_final_v1', SAVE_V = 1, MIGRATE = {};
+      try {
+        var raw = localStorage.getItem(KEY);
+        if (!raw) return;
+        var s = JSON.parse(raw), v = s.saveV || 1;
+        if (v >= SAVE_V) return;
+        for (var n = v + 1; n <= SAVE_V; n++) if (MIGRATE[n]) MIGRATE[n](s);
+        s.saveV = SAVE_V;
+        localStorage.setItem(KEY, JSON.stringify(s));
+      } catch (e) {}
+    })();
+  </script>
